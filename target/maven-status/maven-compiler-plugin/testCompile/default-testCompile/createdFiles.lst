@@ -1,0 +1,12 @@
+com\HRM\testcases\ForgotPasswordLinkTest.class
+com\HRM\testcases\HRMExistingEmployeeDetailsTest.class
+com\HRM\testcases\OrangeHRMEmpDetailsTest.class
+com\HRM\testcases\Report_Supevisor_Test.class
+com\HRM\testcases\HRM_MembershipTest.class
+com\HRM\testcases\LoginInvalidCred.class
+com\HRM\testcases\HRMJobHistoryTest.class
+com\HRM\testcases\HRMSalaryDetailsTest.class
+com\HRM\testcases\HRMValidLoginTest.class
+com\HRM\testcases\HRMEmployeeEditDetailsTest.class
+com\HRM\testcases\TerminateHRMEmpTest.class
+com\HRM\testcases\HRMAddNewUserTest.class
